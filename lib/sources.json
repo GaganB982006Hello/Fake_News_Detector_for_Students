@@ -1,0 +1,20 @@
+{
+  "credible": [
+    "nytimes.com",
+    "bbc.co.uk",
+    "bbc.com",
+    "theguardian.com",
+    "washingtonpost.com",
+    "reuters.com",
+    "apnews.com"
+  ],
+  "satire": [
+    "theonion.com",
+    "clickhole.com",
+    "satirewire.com"
+  ],
+  "questionable": [
+    "example-fake-site.com",
+    "someblog.example"
+  ]
+}
