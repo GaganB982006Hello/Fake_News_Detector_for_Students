@@ -195,7 +195,7 @@ export default async function handler(req, res) {
 
     // If no LLM configured, return fallback
     const provider = process.env.LLM_PROVIDER || '';
-    if (!provider || (provider === 'openai' && !process.env.OPENAI_API_KEY) || (provider === 'google' && !process.env.GOOGLE_API_KEY)) {
+    if (!provider || (provider === 'openai' && !process.env.OPENAI_API_KEY) || (provider === 'google' && !process.env.GEMINI_API_KEY)) {
       return res.status(200).json({ ok: true, report: fallbackReport, raw: null, searchResults });
     }
 
@@ -233,7 +233,7 @@ export default async function handler(req, res) {
     let llmRawOutput;
     try {
       if (provider === 'openai') llmRawOutput = await callOpenAI(process.env.OPENAI_API_KEY, systemPrompt, userContent);
-      else if (provider === 'google') llmRawOutput = await callGoogleGemini(process.env.GOOGLE_API_KEY, systemPrompt, userContent);
+      else if (provider === 'google') llmRawOutput = await callGoogleGemini(process.env.GEMINI_API_KEY, systemPrompt, userContent);
       else throw new Error('Unsupported LLM_PROVIDER');
     } catch (e) {
       // LLM failed - return fallback

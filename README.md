@@ -16,7 +16,7 @@ VeriFact AI is a powerful, student-focused tool designed to combat misinformatio
 ### 1. Local Setup
 1.  Clone this repository.
 2.  Copy `.env.example` to `.env` and fill in your API keys.
-    - `GOOGLE_API_KEY`: Get one for free at [Google AI Studio](https://aistudio.google.com/).
+    - `GEMINI_API_KEY`: Your Google AI Studio API key.free at [Google AI Studio](https://aistudio.google.com/).
     - `TAVILY_API_KEY`: (Optional) Get one at [Tavily](https://tavily.com/).
 3.  Install dependencies and run:
     ```bash
